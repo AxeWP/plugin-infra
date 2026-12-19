@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.0](https://github.com/AxeWP/plugin-infra/compare/v0.5.0...v0.6.0) (2026-12-19)
+
+
+### Features
+
+* **deps:** bump amannn/action-semantic-pull-request ([#57](https://github.com/AxeWP/plugin-infra/issues/57)) ([0b07a77](https://github.com/AxeWP/plugin-infra/commit/0b07a77eaf17fe7e9ece33450e83fe26c0e7e63d))
+* **deps:** bump googleapis/release-please-action ([#64](https://github.com/AxeWP/plugin-infra/issues/64)) ([3f2f8da](https://github.com/AxeWP/plugin-infra/commit/3f2f8da843abc2b8d3541a6b3bb2c64a9521c93c))
+* **deps:** bump the github-actions group with 2 updates ([#61](https://github.com/AxeWP/plugin-infra/issues/61)) ([024d3bb](https://github.com/AxeWP/plugin-infra/commit/024d3bb576bb501a0d9c81ab5d86d1b6e7a0ce84))
+
 ## [0.5.0](https://github.com/AxeWP/plugin-infra/compare/v0.4.0...v0.5.0) (2026-11-30)
 
 
