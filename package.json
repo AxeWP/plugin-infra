@@ -60,7 +60,7 @@
 	},
 	"devDependencies": {
 		"@eslint/json": "^2.1.2",
-		"@wordpress/eslint-plugin": "^28.2.0",
+		"@wordpress/eslint-plugin": "^29.0.0",
 		"@wordpress/prettier-config": "^5.4.1",
 		"eslint": "^10.17.0",
 		"lefthook": "^2.3.3",
